@@ -29,7 +29,7 @@ It enables **patients** to upload reports, trigger emergencies, and book appoint
 - Trigger **emergency alert** → sends SMS & voice call via Twilio
 - View prescriptions from doctors (from RDS)
 - Book appointments and view confirmations
-- Receive real-time notifications through AWS SNS
+- Receive real-time notifications through AWS SNS.
 
 ---
 
