@@ -12,7 +12,7 @@ It enables **patients** to upload reports, trigger emergencies, and book appoint
 
 ---
 
-## 🚀 Key Features
+## 🚀 Key Features used for easy 
 
 ### 👨‍⚕️ Doctor Side
 - Secure doctor login via **AWS Cognito**
