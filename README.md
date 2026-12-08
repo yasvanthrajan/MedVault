@@ -33,7 +33,7 @@ It enables **patients** to upload reports, trigger emergencies, and book appoint
 
 ---
 
-## 🏗️ System Architecture
+## 🏗️ System Architecture with url
 
 Below is the complete MedVault architecture connecting frontend, backend, and AWS cloud services:
 
